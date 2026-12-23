@@ -1,17 +1,17 @@
 PRIVACY POLICY
 Karligen: all Android apps on Google Play
- 
-Last updated: 23 December 2026
- 
- 
+
+Last updated: 24 December 2026
+
+
 1. WHO WE ARE AND WHAT THIS COVERS
- 
+
 Karligen publishes free Android games on Google Play. The developer is
 Biswajit Karmakar, Bangladesh. In this policy, "we" means Karligen.
- 
+
 This one policy applies to the current version of every Android app that
 Karligen publishes on Google Play, including:
- 
+
   - Flappy Monkey (com.recinit.flappymonkey)
   - Bubble Shooter Valentine (com.bk.recinit.loveshooter)
   - Jacks Adventure (com.bk.game.jacksadventure)
@@ -20,107 +20,140 @@ Karligen publishes on Google Play, including:
   - Haunted Castle (com.bk.recinit.hauntedcastle)
   - Run To The Future (com.bk.recinit.runtothefuture)
   - Cave Diver Classic (com.bk.recinit.cavediver)
- 
+
 If an app ever works differently from what is written here, we will name that
 app and explain the difference on this page.
- 
- 
+
+
 2. THE SHORT VERSION
- 
-  - We do not collect, use, share or sell your personal or sensitive data.
+
+  - Karligen does not collect, store or sell your personal data. Flappy Monkey
+    shows ads from Google AdMob, and Google collects some data to do that.
+    Section 3 explains it.
   - Our apps have no accounts and do not ask for your name, email, contacts or
     location.
-  - Our apps contain no advertising and no analytics or tracking code.
+  - Our other apps listed above contain no advertising, and none of our apps
+    contain separate analytics code.
   - Your game progress stays on your device.
- 
- 
-3. INFORMATION STORED ON YOUR DEVICE
- 
+
+
+3. APPS WITH ADVERTISING
+
+This section applies to Flappy Monkey (com.recinit.flappymonkey), version
+2.0.0 and later, which shows ads from Google AdMob.
+
+To show ads, measure how they perform and prevent fraud, Google's advertising
+code automatically collects and shares:
+
+  - Your IP address, which can show your approximate location.
+  - How you use the app and its ads, such as app starts, taps and video views.
+  - Diagnostic information, such as crash logs and performance.
+  - Device and app identifiers, such as the app set ID. The Android
+    advertising ID is not used.
+
+This data is encrypted while it is sent. We ask Google to treat every player
+as a child, so ads are never personalized and must be suitable for a general
+audience (rated G). Video ads open only if you choose to watch one for bonus
+bananas. You can play offline, and then no ads are loaded.
+
+Google's policy: https://policies.google.com/privacy
+
+How Google uses data from apps like this:
+https://policies.google.com/technologies/partner-sites
+
+
+4. INFORMATION STORED ON YOUR DEVICE
+
 Our apps save things like high scores, levels, unlocked items and settings on
 your device, normally in storage that is private to the app. Tom Rescue Angela
 may save its scores and settings in a small file in the device's shared
 storage. We cannot see any of this information.
- 
+
 If backup is turned on in your Android settings, Android may copy it to your
 own Google account. Google handles that backup under its own privacy policy.
- 
- 
-4. PERMISSIONS
- 
+
+
+5. PERMISSIONS
+
 Android shows the permissions each app requests. Depending on the app, they
 may include:
- 
+
   - Vibration: a short buzz during play.
   - Keep the device awake: stops the screen from turning off during play.
-  - Internet and network state: requested by some of our games. We do not use
-    them to send information about you.
+  - Internet and network state: used by Flappy Monkey to load ads. Some other
+    games request it too, but do not use it to send information about you.
   - Storage: requested by some of our games, to save the game's own files. We
     do not use it to read, copy or send your personal files.
- 
- 
-5. LINKS AND SHARING
- 
+
+
+6. LINKS AND SHARING
+
 Some apps have buttons that open Google Play, for example to rate the app or
 see our other games. Some let you share a score through Android's share menu.
 Nothing is sent unless you choose to send it. Once you leave our app, the
 privacy policy of the service you open applies.
- 
- 
-6. GOOGLE PLAY
- 
+
+
+7. GOOGLE PLAY
+
 Google Play handles downloads, ratings and reviews under Google's Privacy
 Policy: https://policies.google.com/privacy
- 
+
 Google may show us reports such as install numbers, crash reports and the
 reviews you post publicly. We use them only to fix problems and improve our
 apps, and we do not use them to identify you.
- 
- 
-7. EMAILS YOU SEND US
- 
+
+
+8. EMAILS YOU SEND US
+
 If you write to us, we receive your email address and whatever you include. We
 use it only to reply and to solve your problem. We do not share it. Ask us at
 any time and we will delete the conversation.
- 
- 
-8. SECURITY
- 
-We do not receive your game data, so we do not store it on any server. Android
-keeps each app's private storage separate from other apps. The Tom Rescue
-Angela file described in section 3 holds only game scores and settings. We
-keep support emails in a password-protected email account.
- 
- 
-9. KEEPING AND DELETING DATA
- 
-We hold no app data about you. To delete the game data on your device, clear
-the app's storage in Android settings or uninstall the app. Tom Rescue
-Angela's file may stay in shared storage, where you can delete it with a file
-manager. You can delete backups in your Google account. To delete emails you
-sent us, write to the address below.
- 
- 
-10. CHILDREN
- 
-We do not collect personal data from anyone, including children. Our Slot
-Machine game contains simulated gambling and is not intended for children. A
-parent or guardian with a question can contact us at the address below.
- 
- 
-11. YOUR RIGHTS
- 
+
+
+9. SECURITY
+
+We do not receive your game data, so we do not store it on any server. Data
+collected by AdMob goes to Google, which protects it under its own policy.
+Android keeps each app's private storage separate from other apps. The Tom
+Rescue Angela file described in section 4 holds only game scores and settings.
+We keep support emails in a password-protected email account.
+
+
+10. KEEPING AND DELETING DATA
+
+We hold no app data about you. Google keeps AdMob data for the periods
+described in its own policy. To delete the game data on your device, clear the
+app's storage in Android settings or uninstall the app. Tom Rescue Angela's
+file may stay in shared storage, where you can delete it with a file manager.
+You can delete backups in your Google account. To delete emails you sent us,
+write to the address below.
+
+
+11. CHILDREN
+
+Karligen does not collect personal data from anyone, including children. In
+Flappy Monkey, every ad request is marked as child-directed: no personalized
+ads, no advertising ID, and only ads rated G. Our Slot Machine game contains
+simulated gambling and is not intended for children. A parent or guardian with
+a question can contact us at the address below.
+
+
+12. YOUR RIGHTS
+
 Depending on where you live, you may have the right to see, correct or delete
 personal data held about you. The only personal data we may hold is an email
-you sent us. Contact us and we will help.
- 
- 
-12. CHANGES TO THIS POLICY
- 
+you sent us. For data collected by AdMob, see Google's policy or contact us
+and we will help.
+
+
+13. CHANGES TO THIS POLICY
+
 If our practices change, we will update this page and the date at the top
 before the change reaches our apps.
- 
- 
-13. CONTACT
- 
+
+
+14. CONTACT
+
 Karligen (Biswajit Karmakar)
 Email: info.recinit@gmail.com
