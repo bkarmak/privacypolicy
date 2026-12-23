@@ -27,20 +27,21 @@ app and explain the difference on this page.
 
 2. THE SHORT VERSION
 
-  - Karligen does not collect, store or sell your personal data. Flappy Monkey
-    shows ads from Google AdMob, and Google collects some data to do that.
+  - Karligen does not collect, store or sell your personal data. Some of our
+    apps show ads from Google AdMob, and Google collects some data to do that.
     Section 3 explains it.
   - Our apps have no accounts and do not ask for your name, email, contacts or
     location.
-  - Our other apps listed above contain no advertising, and none of our apps
-    contain separate analytics code.
+  - An app that shows ads has the "Contains ads" label on its Google Play
+    page. None of our apps contain separate analytics code.
   - Your game progress stays on your device.
 
 
 3. APPS WITH ADVERTISING
 
-This section applies to Flappy Monkey (com.recinit.flappymonkey), version
-2.0.0 and later, which shows ads from Google AdMob.
+This section applies to each of our apps that shows ads from Google AdMob. You
+can recognise them by the "Contains ads" label on Google Play. The first is
+Flappy Monkey, from version 2.0.0.
 
 To show ads, measure how they perform and prevent fraud, Google's advertising
 code automatically collects and shares:
@@ -48,13 +49,19 @@ code automatically collects and shares:
   - Your IP address, which can show your approximate location.
   - How you use the app and its ads, such as app starts, taps and video views.
   - Diagnostic information, such as crash logs and performance.
-  - Device and app identifiers, such as the app set ID. The Android
-    advertising ID is not used.
+  - Device and app identifiers, such as the app set ID.
 
-This data is encrypted while it is sent. We ask Google to treat every player
-as a child, so ads are never personalized and must be suitable for a general
-audience (rated G). Video ads open only if you choose to watch one for bonus
-bananas. You can play offline, and then no ads are loaded.
+This data is encrypted while it is sent. Without an internet connection, no
+ads are loaded.
+
+Apps suitable for children, including Flappy Monkey: we ask Google to treat
+every player as a child. Ads are never personalized, are rated G for a general
+audience, and the Android advertising ID is not used.
+
+Apps not intended for children, such as our Slot Machine game: if they show
+ads, the Android advertising ID may also be collected and ads may be
+personalized. You can delete or reset this ID in Android settings. Where the
+law requires it, the app asks for your consent first.
 
 Google's policy: https://policies.google.com/privacy
 
@@ -80,8 +87,9 @@ may include:
 
   - Vibration: a short buzz during play.
   - Keep the device awake: stops the screen from turning off during play.
-  - Internet and network state: used by Flappy Monkey to load ads. Some other
-    games request it too, but do not use it to send information about you.
+  - Internet and network state: used to load ads in apps that show them. Some
+    apps without ads request it too, but do not use it to send information
+    about you.
   - Storage: requested by some of our games, to save the game's own files. We
     do not use it to read, copy or send your personal files.
 
@@ -133,10 +141,10 @@ write to the address below.
 11. CHILDREN
 
 Karligen does not collect personal data from anyone, including children. In
-Flappy Monkey, every ad request is marked as child-directed: no personalized
-ads, no advertising ID, and only ads rated G. Our Slot Machine game contains
-simulated gambling and is not intended for children. A parent or guardian with
-a question can contact us at the address below.
+our apps suitable for children, every ad request is marked as child-directed:
+no personalized ads, no advertising ID, and only ads rated G. Our Slot Machine
+game contains simulated gambling and is not intended for children. A parent or
+guardian with a question can contact us at the address below.
 
 
 12. YOUR RIGHTS
